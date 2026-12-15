@@ -1,0 +1,48 @@
+{
+  "name": "chessvision-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.11.0 <25" },
+  "scripts": {
+    "postinstall": "node scripts/engine.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run --dir tests/unit",
+    "test:browser": "node scripts/browser-tests.mjs"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "dexie": "4.4.7",
+    "dexie-react-hooks": "4.4.0",
+    "framer-motion": "15.0.2",
+    "lucide-react": "1.91.0",
+    "react": "19.3.1",
+    "react-chessboard": "5.12.4",
+    "react-dom": "19.3.1",
+    "react-is": "19.3.1",
+    "react-router-dom": "7.18.7",
+    "recharts": "3.11.3",
+    "stockfish": "19.0.2",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.66.0",
+    "@tailwindcss/vite": "4.3.5",
+    "@types/node": "^24.0.0",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "8.76.0",
+    "vite": "8.4.3",
+    "vitest": "5.1.2"
+  }
+}

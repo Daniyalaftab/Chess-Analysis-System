@@ -1,0 +1,12 @@
+node_modules/
+.vercel/
+dist/
+public/engine/
+public/licenses/
+.env
+.env.*
+!.env.example
+test-results/
+playwright-report/
+*.zip
+/GitHub-Upload/

@@ -1,0 +1,11 @@
+# Known limitations
+
+- The free core uses Stockfish 19 Lite single-threaded. Depth is a target within a time budget. Review classifications and probabilities depend on search effort and engine-model assumptions. The app distinguishes White's score from a human win probability.
+- The opening catalog contains 12 families and uses exact move order. ECO coverage, transposition recognition, and public opening popularity statistics are outside this release.
+- The mentor is deterministic. Its fixed topics use engine continuations, material, legal moves, chess motifs, and match review findings. Hinglish covers the primary explanation paths. Some chess notation, motif titles, and UI labels remain English.
+- Generated training puzzles use the selected engine move and also accept immediate checkmate. Other objectively equivalent moves may require the user to check the position on the analysis board. Tactical tags cover verified move and board patterns. They do not classify every possible tactical motif.
+- Game URL searches use one player's published archives and scan up to 12 months per attempt. Choose an older month to change the search window. Publishing delays, rate limits, and unavailable archives can require PGN import. ChessVision uses direct browser access and the tested endpoint publishes a wildcard CORS header.
+- Clock handling is for training. Draws detected by Chess.js are applied automatically. The clock timeout checks for a bare opposing king. Full tournament adjudication of every possible mating sequence and claim procedure is outside this release. In-progress AI clocks are session-scoped.
+- Browser storage is local to one origin and can be cleared by the browser. IndexedDB backups are portable. Shared links store only compressed PGN and have a length cap. Cloud accounts, a hosted report store, a backend proxy, and external LLM services are outside this release.
+- The settings include three board palettes and the React Chessboard piece set. Additional piece themes, touch-based square annotation gestures, and panel dragging are outside this release. The analysis panel can be hidden. Full-screen behavior depends on the browser's Fullscreen API.
+- The production bundle was validated locally. Public Vercel and Render deployments and testing on physical iOS and Android devices remain unverified.

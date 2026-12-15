@@ -1,0 +1,11 @@
+node_modules/
+dist/
+public/engine/
+public/licenses/
+test-results/
+playwright-report/
+docs/screenshots/
+*.zip
+/GitHub-Upload/
+.env
+.env.*
