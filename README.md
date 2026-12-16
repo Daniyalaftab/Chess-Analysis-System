@@ -1,5 +1,7 @@
 # ChessVision AI
 
+**[Open the live Analysis Board](https://chess-analysis-5jr.pages.dev/analysis)** — hosted on Cloudflare Pages.
+
 ChessVision AI is a browser-based chess analysis studio. Stockfish 19 Lite runs in a Web Worker with an embedded NNUE network. Practice, game review, puzzles, and local storage work without an application server, account, database subscription, or AI API key.
 
 ## Run on Windows
